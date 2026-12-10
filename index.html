@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bösch Engineering Bikes – professionelle Bike-Reparatur, Wartung und Service in Unterwasser.">
+  <title>Bösch Engineering Bikes | Bike-Werkstatt Unterwasser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Zur Startseite">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span><strong>BÖSCH</strong><small>ENGINEERING BIKES</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#werkstatt">Werkstatt</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-cta" href="#termin">Termin anfragen</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Bike-Werkstatt · Unterwasser</p>
+        <h1 id="hero-title">Dein Bike.<br><span>Perfekt umgesetzt.</span></h1>
+        <p class="hero-lead">Präzise Wartung, zuverlässige Reparatur und persönlicher Service – für unbesorgte Fahrten auf jeder Strecke.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#termin">Termin anfragen</a>
+          <a class="button button-ghost" href="#leistungen">Leistungen ansehen</a>
+        </div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Mountainbike in der Werkstatt">
+        <div class="speed-line line-one"></div>
+        <div class="speed-line line-two"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Besondere Vorteile">
+      <div><strong>Präzise</strong><span>Sorgfältige Arbeit</span></div>
+      <div><strong>Persönlich</strong><span>Direkter Service</span></div>
+      <div><strong>Zuverlässig</strong><span>Fahrtauglich gemacht</span></div>
+    </section>
+
+    <section class="section services" id="leistungen">
+      <div class="section-heading">
+        <p class="eyebrow dark">Was wir machen</p>
+        <h2>Leistungen, die sitzen.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Inspektion & Wartung</h3>
+          <p>Bremsen, Schaltung, Lager und Reifen – dein Bike wird rundum geprüft und fachgerecht eingestellt.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Reparaturen</h3>
+          <p>Schnelle und dauerhafte Lösungen für Defekte, Verschleiß und unerwartete Schäden.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>Individueller Service</h3>
+          <p>Bedarfsgerechte Umbauten, Komponentenberatung und persönliche Lösungen für dein Bike.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section workshop" id="werkstatt">
+      <div class="workshop-image" role="img" aria-label="Detaillierte Wartungsarbeit am Fahrrad">
+        <span class="image-tag">Praxis statt Show</span>
+      </div>
+      <div class="workshop-copy">
+        <p class="eyebrow dark">Die Werkstatt</p>
+        <h2>Technik verstehen. Sauber arbeiten.</h2>
+        <p>Bei Bösch Engineering Bikes steht die Sorgfalt im Vordergrund. Jedes Bike wird individuell behandelt – mit Erfahrung, den richtigen Werkzeugen und einem Auge fürs Detail.</p>
+        <ul>
+          <li>Klare Beratung vor der Arbeit</li>
+          <li>Solide, prüfbare Ausführung</li>
+          <li>Service für zahlreiche Bike-Typen</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontakt">
+      <div class="contact-card">
+        <p class="eyebrow">Direkt erreichbar</p>
+        <h2>Bereit für dein nächstes Service?</h2>
+        <p>Sag uns kurz, was dein Bike braucht.</p>
+        <div class="contact-details">
+          <a href="mailto:ruedi.boesch@gmail.com">ruedi.boesch@gmail.com</a>
+          <address>Chüeboden 19<br>9657 Unterwasser</address>
+        </div>
+      </div>
+
+      <form class="appointment-form" id="termin">
+        <h3>Termin anfragen</h3>
+        <div class="form-row">
+          <label>Vor- und Nachname
+            <input type="text" name="name" required placeholder="Dein Name">
+          </label>
+          <label>E-Mail
+            <input type="email" name="email" required placeholder="name@email.ch">
+          </label>
+        </div>
+        <label>Was ist zu tun?
+          <select name="service" required>
+            <option value="" selected disabled>Leistung auswählen</option>
+            <option>Inspektion / Wartung</option>
+            <option>Reparatur</option>
+            <option>Umbau / Beratung</option>
+            <option>Sonstiges</option>
+          </select>
+        </label>
+        <label>Nachricht
+          <textarea name="message" rows="5" placeholder="Bike-Typ, gewünschter Termin oder Problem..."></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Anfrage vorbereiten</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span><strong>BÖSCH</strong><small>ENGINEERING BIKES</small></span>
+    </a>
+    <p>Chüeboden 19 · 9657 Unterwasser</p>
+    <p>© <span id="year"></span> Bösch Engineering Bikes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

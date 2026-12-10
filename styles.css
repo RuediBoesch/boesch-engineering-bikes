@@ -1,0 +1,170 @@
+:root {
+  --ink: #171a18;
+  --forest: #163a2d;
+  --lime: #c9ff3d;
+  --cream: #f2f0e8;
+  --white: #fff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  height: 88px;
+  padding: 0 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  z-index: 20;
+  width: 100%;
+  color: var(--white);
+  border-bottom: 1px solid rgba(255,255,255,.18);
+}
+.brand { color: inherit; text-decoration: none; display: flex; align-items: center; gap: 11px; }
+.brand-mark {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font: 700 25px/1 Impact, "Arial Narrow", sans-serif;
+}
+.brand strong { display: block; font: 700 20px/1 Impact, "Arial Narrow", sans-serif; letter-spacing: .08em; }
+.brand small { display: block; margin-top: 5px; font-size: 8px; letter-spacing: .22em; }
+.nav { display: flex; align-items: center; gap: 32px; }
+.nav a { color: inherit; text-decoration: none; font-size: 14px; font-weight: 600; }
+.nav-cta { border: 1px solid rgba(255,255,255,.55); padding: 13px 18px; }
+.menu-button { display: none; }
+
+.hero {
+  min-height: 690px;
+  height: 88vh;
+  max-height: 820px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 52% 48%;
+  background:
+    linear-gradient(90deg, rgba(13,35,27,.98) 0%, rgba(13,35,27,.94) 48%, rgba(13,35,27,.12) 78%),
+    url("hero-bike.svg") 72% center/cover;
+  color: var(--white);
+  overflow: hidden;
+}
+.hero-content { align-self: center; padding: 70px 2vw 0 8vw; z-index: 2; }
+.eyebrow { text-transform: uppercase; letter-spacing: .22em; font-size: 12px; font-weight: 700; color: var(--lime); }
+.eyebrow.dark { color: #5e725f; }
+.hero h1, h2, h3 { font-family: Impact, "Arial Narrow", sans-serif; }
+.hero h1 {
+  margin: 18px 0 24px;
+  font-size: clamp(58px, 7.2vw, 112px);
+  line-height: .88;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+.hero h1 span { color: var(--lime); }
+.hero-lead { max-width: 570px; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.55; color: rgba(255,255,255,.82); }
+.hero-actions { display: flex; gap: 12px; margin-top: 34px; }
+.button { min-height: 52px; padding: 0 22px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; border: 0; font: 700 14px Arial, sans-serif; cursor: pointer; }
+.button-primary { background: var(--lime); color: var(--ink); }
+.button-ghost { color: var(--white); border: 1px solid rgba(255,255,255,.5); }
+.hero-visual { position: relative; }
+.speed-line { position: absolute; height: 2px; background: var(--lime); transform: rotate(-35deg); opacity: .9; }
+.line-one { width: 210px; right: 5%; bottom: 24%; }
+.line-two { width: 110px; right: 20%; bottom: 31%; }
+
+.trust-strip {
+  min-height: 125px;
+  background: var(--lime);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0 8vw;
+}
+.trust-strip div { display: flex; flex-direction: column; justify-content: center; border-right: 1px solid rgba(23,26,24,.16); padding-left: 11%; }
+.trust-strip div:last-child { border-right: 0; }
+.trust-strip strong { font: 700 24px Impact, "Arial Narrow", sans-serif; text-transform: uppercase; }
+.trust-strip span { margin-top: 4px; font-size: 14px; }
+
+.section { padding: 110px 8vw; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 42px; }
+.section-heading h2, .workshop-copy h2, .contact h2 { font-size: clamp(42px, 5vw, 72px); line-height: .98; text-transform: uppercase; letter-spacing: -.025em; margin: 10px 0 0; }
+.services { background: var(--cream); }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.service-card { min-height: 310px; background: var(--white); padding: 34px; border-bottom: 4px solid transparent; transition: .25s ease; }
+.service-card:hover { transform: translateY(-8px); border-bottom-color: var(--lime); }
+.service-number { color: #80947e; font: 600 14px Impact, "Arial Narrow", sans-serif; }
+.service-card h3 { font-size: 30px; text-transform: uppercase; margin: 72px 0 12px; }
+.service-card p { color: #5f645f; line-height: 1.7; }
+
+.workshop { display: grid; grid-template-columns: 58% 42%; padding: 0; background: var(--white); }
+.workshop-image {
+  min-height: 630px;
+  position: relative;
+  background: url("workshop.svg") center/cover;
+}
+.image-tag { position: absolute; left: 28px; bottom: 28px; background: var(--lime); padding: 13px 16px; font-weight: 700; text-transform: uppercase; font-size: 12px; }
+.workshop-copy { align-self: center; padding: 70px 7vw 70px 5vw; }
+.workshop-copy > p:not(.eyebrow) { color: #626662; line-height: 1.75; margin: 28px 0; }
+.workshop-copy ul { list-style: none; padding: 0; margin: 0; }
+.workshop-copy li { border-top: 1px solid #dadcd5; padding: 15px 0; font-weight: 700; }
+.workshop-copy li::before { content: "↗"; color: #78946f; margin-right: 12px; }
+
+.contact { background: var(--forest); color: var(--white); display: grid; grid-template-columns: 42% 58%; gap: 7%; }
+.contact-card { align-self: start; }
+.contact-card h2 { max-width: 520px; }
+.contact-card > p:not(.eyebrow) { color: rgba(255,255,255,.7); }
+.contact-details { margin-top: 40px; display: flex; flex-direction: column; gap: 24px; }
+.contact-details a { color: var(--lime); text-decoration: none; font-weight: 700; }
+.contact-details address { font-style: normal; line-height: 1.7; }
+.appointment-form { background: var(--white); color: var(--ink); padding: 38px; }
+.appointment-form h3 { margin: 0 0 24px; font-size: 34px; text-transform: uppercase; }
+.appointment-form label { display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 700; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.appointment-form label { margin-bottom: 16px; }
+.appointment-form input, .appointment-form select, .appointment-form textarea { width: 100%; border: 1px solid #d7dad3; background: #fafafa; padding: 14px; font: 400 15px Arial, sans-serif; border-radius: 0; }
+.appointment-form textarea { resize: vertical; }
+.appointment-form input:focus, .appointment-form select:focus, .appointment-form textarea:focus { outline: 2px solid var(--lime); border-color: var(--ink); }
+.appointment-form .button { width: 100%; }
+.form-status { min-height: 20px; font-size: 13px; }
+
+.footer { min-height: 150px; padding: 35px 8vw; display: flex; align-items: center; justify-content: space-between; background: #101512; color: white; font-size: 13px; }
+
+@media (max-width: 900px) {
+  .header { height: 76px; }
+  .menu-button { display: block; background: none; border: 1px solid rgba(255,255,255,.5); color: white; height: 40px; padding: 0 12px; }
+  .nav { display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--forest); padding: 24px 5vw; flex-direction: column; align-items: stretch; gap: 20px; }
+  .nav.open { display: flex; }
+  .hero { height: auto; min-height: 650px; grid-template-columns: 1fr; background-position: 62% center; }
+  .hero-content { padding: 130px 6vw 70px; }
+  .hero h1 { font-size: clamp(54px, 16vw, 82px); }
+  .trust-strip { padding: 0 4vw; }
+  .trust-strip div { padding-left: 8%; }
+  .section { padding: 80px 6vw; }
+  .service-grid { grid-template-columns: 1fr; }
+  .service-card { min-height: 240px; }
+  .service-card h3 { margin-top: 42px; }
+  .workshop { grid-template-columns: 1fr; }
+  .workshop-image { min-height: 420px; }
+  .workshop-copy { padding: 70px 6vw; }
+  .contact { grid-template-columns: 1fr; }
+  .appointment-form { margin-top: 20px; }
+  .footer { align-items: flex-start; flex-direction: column; gap: 18px; }
+}
+
+@media (max-width: 560px) {
+  .brand small { display: none; }
+  .hero { background: linear-gradient(180deg, rgba(13,35,27,.98) 0%, rgba(13,35,27,.72) 65%, rgba(13,35,27,.25) 100%), url("hero-bike.svg") 62% bottom/cover; }
+  .hero-actions { flex-direction: column; }
+  .button { width: 100%; }
+  .trust-strip { grid-template-columns: 1fr; padding: 12px 6vw; }
+  .trust-strip div { min-height: 82px; border-right: 0; border-bottom: 1px solid rgba(23,26,24,.16); }
+  .trust-strip div:last-child { border-bottom: 0; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .appointment-form { padding: 26px 20px; }
+}
